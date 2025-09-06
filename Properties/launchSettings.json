@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Examen_Castro_L": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
